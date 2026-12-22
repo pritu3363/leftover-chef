@@ -103,7 +103,9 @@ export default function Home() {
     <>
       <div className="blob one" /><div className="blob two" /><div className="blob three" />
 
-      <nav className="glass nav">
+           <nav className="glass nav">
+        <span className="logo"><GiChefToque /> Leftover Chef</span>
+      </nav>
         <span className="logo"><GiChefToque /> Leftover Chef</span>
         <div>
           <a href="#kitchen"><FaCarrot /> Kitchen</a>
