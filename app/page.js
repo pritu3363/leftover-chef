@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { FaHeart, FaRegHeart, FaSearch, FaYoutube, FaLeaf, FaUtensils, FaTimes, FaPlus, FaDice, FaCarrot, FaMagic } from 'react-icons/fa';
 import { GiCookingPot, GiChefToque, GiIndiaGate } from 'react-icons/gi';
-import { findRecipes, getMeal, randomMeal, ingredientImage } from './api';
+import { findRecipes, getMeal, randomMeal, ingredientImage } from '../api';
 
 const PANTRY = ['Chicken', 'Eggs', 'Rice', 'Potatoes', 'Tomatoes', 'Onion', 'Garlic', 'Cheese',
   'Milk', 'Butter', 'Carrots', 'Mushrooms', 'Paneer', 'Bread', 'Flour', 'Lentils', 'Chickpeas', 'Spinach'];
